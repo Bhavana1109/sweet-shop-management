@@ -257,7 +257,6 @@ Snapshots:   0 total
 Time:        9.131 s
 Ran all test suites.
 
-````
 #  Screenshots
 
 ![Home Page](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/home-page.png)
@@ -281,9 +280,9 @@ Ran all test suites.
 ![Purchase Button](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/puchase-button.png)
 ![Purchase](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/purchase.png)
 
----
 
-## 🤖 My AI Usage
+
+##  My AI Usage
 
 In building this project, I used AI tools to assist and accelerate development:
 
@@ -302,7 +301,7 @@ In building this project, I used AI tools to assist and accelerate development:
   - **Cons**: Sometimes AI gave too much/unnecessary code. I had to filter what was actually useful.  
   Overall, AI acted like a coding partner: it accelerated my workflow, gave me confidence when I stuck, and allowed me to focus more on design and functionality.
 
----
+
 
 ## Author
 
