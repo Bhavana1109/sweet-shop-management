@@ -258,29 +258,28 @@ Time:        9.131 s
 Ran all test suites.
 
 ````
+#  Screenshots
 
-![Home Page](./screenshots/home-page.png)
-![Register Page](./screenshots/register.png)
-![Login Page](./screenshots/login-page.png)
+![Home Page](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/home-page.png)
+![Register Page](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/register.png)
+![Login Page](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/login-page.png)
 
 ## Admin Dashboard View
-![Admin Login](./screenshots/admin-login.png)
-![Admin Dashboard](./screenshots/admin-dashboard.png)
-![Add New Sweet](./screenshots/add-new-sweet.png)
-![Sweet Created](./screenshots/sweet-created.png)
-![Sweet Deleted](./screenshots/sweet-deleted.png)
-![Delete Popup](./screenshots/delete-popup.png)
-![Sweet Restocked](./screenshots/sweet-restocked.png)
-![Update Form](./screenshots/update-form.png)
-![Updated Sweet](./screenshots/updated-sweet.png)
+![Admin Login](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/admin-login.png)
+![Admin Dashboard](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/admin-dashboard.png)
+![Add New Sweet](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/add-new-sweet.png)
+![Sweet Created](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/sweet-created.png)
+![Delete Popup](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/delete-popup.png)
+![Sweet Deleted](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/sweet-deleted.png)
+![Sweet Restocked](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/sweet-restocked.png)
+![Update Form](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/update-form.png)
+![Updated Sweet](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/updated-sweet.png)
 
 ## User Dashboard View
-![User Page](./screenshots/user-page.png)
-![Search](./screenshots/search.png)
-![Purchase Button](./screenshots/puchase-button.png)
-![Purchase Flow](./screenshots/purchase.png)
-
-
+![User Page](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/user-page.png)
+![Search](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/search.png)
+![Purchase Button](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/puchase-button.png)
+![Purchase](https://github.com/Bhavana1109/sweet-shop-management/blob/a57ecfcb338b30cd7a59c58626748387d7911810/screenshots/purchase.png)
 
 ---
 
