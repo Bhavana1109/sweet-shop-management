@@ -259,29 +259,27 @@ Ran all test suites.
 
 ````
 
-## Screenshots
+![Home Page](./screenshots/home-page.png)
+![Register Page](./screenshots/register.png)
+![Login Page](./screenshots/login-page.png)
 
-![Dashboard View]
-(./screenshots/home-page.png)
-(./screenshots/register.png)
-(./screenshots/login-page.png)
+## Admin Dashboard View
+![Admin Login](./screenshots/admin-login.png)
+![Admin Dashboard](./screenshots/admin-dashboard.png)
+![Add New Sweet](./screenshots/add-new-sweet.png)
+![Sweet Created](./screenshots/sweet-created.png)
+![Sweet Deleted](./screenshots/sweet-deleted.png)
+![Delete Popup](./screenshots/delete-popup.png)
+![Sweet Restocked](./screenshots/sweet-restocked.png)
+![Update Form](./screenshots/update-form.png)
+![Updated Sweet](./screenshots/updated-sweet.png)
 
-![Admin Dashboard View]
-(./screenshots/admin-login.png)
-(./screenshots/admin-dashboard.png)
-(./screenshots/add-new-sweet.png)
-(./screenshots/sweet-created.png)
-(./screenshots/sweet-deleted.png)
-(./screenshots/delete-popup.png)
-(./screenshots/sweet-restocked.png)
-(./screenshots/update-form.png)
-(./screenshots/updated-sweet.png)
+## User Dashboard View
+![User Page](./screenshots/user-page.png)
+![Search](./screenshots/search.png)
+![Purchase Button](./screenshots/puchase-button.png)
+![Purchase Flow](./screenshots/purchase.png)
 
-![User Dashboard View]
-(./screenshots/user-page.png)
-(./screenshots/search.png)
-(./screenshots/puchase-button.png)
-(./screenshots/purchase.png)
 
 
 ---
