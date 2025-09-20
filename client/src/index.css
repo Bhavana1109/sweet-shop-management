@@ -1,0 +1,206 @@
+/*body { font-family: Arial, sans-serif; padding: 12px; }*/
+/* Global Styles */
+/*html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+
+.landing-page {
+  overflow: hidden;
+}
+
+.app-container {
+  overflow-y: auto; 
+}*/
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+/* Lock scroll (used only on landing) */
+.noscroll {
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* Enable scroll (used on dashboard etc.) */
+.scrollable {
+  overflow-y: auto;
+  min-height: 100vh;
+}
+
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8fafc; /* light gray background */
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #4f46e5; /* Indigo */
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+nav a {
+  color: white;
+  margin: 0 8px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav button {
+  background: #ef4444;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background: #dc2626;
+}
+
+/* Sweet Card */
+.sweet-card {
+  border: 1px solid #ddd;
+  padding: 16px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sweet-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.sweet-card h3 {
+  margin: 0 0 6px;
+  color: #111827;
+}
+
+.sweet-card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Buttons */
+button {
+  border: none;
+  padding: 6px 12px;
+  margin-right: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:disabled {
+  background: #9ca3af;
+  color: white;
+  cursor: not-allowed;
+}
+
+button.purchase {
+  background: #10b981; /* green */
+  color: white;
+}
+
+button.purchase:hover {
+  background: #059669;
+}
+
+button.restock {
+  background: #facc15; /* yellow */
+}
+
+button.edit {
+  background: #3b82f6; /* blue */
+  color: white;
+}
+
+button.edit:hover {
+  background: #2563eb;
+}
+
+button.delete {
+  background: #ef4444; /* red */
+  color: white;
+}
+
+button.delete:hover {
+  background: #dc2626;
+}
+
+/* Forms */
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  margin-top: 20px;
+}
+
+form h2, form h3 {
+  margin-bottom: 16px;
+}
+
+form input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+form button {
+  width: 100%;
+  background: #4f46e5;
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+  margin-top: 6px;
+}
+
+form button:hover {
+  background: #4338ca;
+}
+
+/* Dashboard Grid */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
