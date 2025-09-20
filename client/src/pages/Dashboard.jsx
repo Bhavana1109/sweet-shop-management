@@ -136,9 +136,9 @@ function AdminPanel({ onCreated }) {
       setQuantity('');
       setShowForm(false);
       onCreated();
-      toast.success("Sweet created successfully ✅");
+      toast.success("Sweet created successfully ");
     } catch (err) {
-      toast.error(err.response?.data?.message || "Create failed ❌");
+      toast.error(err.response?.data?.message || "Create failed ");
     }
   };
 
@@ -219,9 +219,9 @@ function EditSweetForm({ sweet, onUpdated, onCancel }) {
         quantity: Number(quantity),
       });
       onUpdated();
-      toast.success("Sweet updated successfully ✏️");
+      toast.success("Sweet updated successfully ");
     } catch (err) {
-      toast.error(err.response?.data?.message || "Update failed ❌");
+      toast.error(err.response?.data?.message || "Update failed ");
     }
   };
 
